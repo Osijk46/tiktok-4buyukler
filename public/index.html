@@ -99,7 +99,7 @@
         H = container.clientHeight;
 
         engine = Engine.create();
-        engine.world.gravity.y = 0.55; // Dengeli düşüş hızı
+        engine.world.gravity.y = 0.25; // Dengeli düşüş hızı
 
         render = Render.create({
             element: container,
@@ -194,7 +194,7 @@
 
         // Engeller: Çiviler (Pegs)
         const pegOpt = { isStatic: true, restitution: 0.85, render: { fillStyle: '#64748b' } };
-        const rows = 6;
+        const rows = 10;
         const startY = H * 0.18;
         const stepY = (H * 0.65) / rows;
 
